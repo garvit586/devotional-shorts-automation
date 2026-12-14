@@ -1,0 +1,626 @@
+[
+  {
+    "chapter": 18,
+    "verse": 1,
+    "sanskrit": "अर्जुन उवाच\n\nसंन्यासस्य महाबाहो तत्त्वमिच्छामि वेदितुम्।\n\nत्यागस्य च हृषीकेश पृथक्केशिनिषूदन।।18.1।।",
+    "transliteration": "arjuna uvācha\nsannyāsasya mahā-bāho tattvam ichchhāmi veditum\ntyāgasya cha hṛiṣhīkeśha pṛithak keśhi-niṣhūdana",
+    "hindi": "।।18.1।। अर्जुन बोले -- हे महाबाहो ! हे हृषीकेश ! हे केशिनिषूदन ! मैं  संन्यास और त्यागका तत्त्व अलग-अलग जानना चाहता हूँ।",
+    "english": "Arjuna said, \"I desire to know the truth about renunciation and abnegation separately, O Krishna.\""
+  },
+  {
+    "chapter": 18,
+    "verse": 2,
+    "sanskrit": "श्री भगवानुवाच\n\nकाम्यानां कर्मणां न्यासं संन्यासं कवयो विदुः।\n\nसर्वकर्मफलत्यागं प्राहुस्त्यागं विचक्षणाः।।18.2।।",
+    "transliteration": "śhrī-bhagavān uvācha\nkāmyānāṁ karmaṇāṁ nyāsaṁ sannyāsaṁ kavayo viduḥ\nsarva-karma-phala-tyāgaṁ prāhus tyāgaṁ vichakṣhaṇāḥ",
+    "hindi": "Hindi Translation By Swami Ramsukhdas",
+    "english": "The Lord said, \"The sages hold that Sannyasa is the giving up of all works motivated by desire, and the wise declare Tyaga to be the abandonment of the fruits of all works."
+  },
+  {
+    "chapter": 18,
+    "verse": 3,
+    "sanskrit": "त्याज्यं दोषवदित्येके कर्म प्राहुर्मनीषिणः।\n\nयज्ञदानतपःकर्म न त्याज्यमिति चापरे।।18.3।।",
+    "transliteration": "tyājyaṁ doṣha-vad ity eke karma prāhur manīṣhiṇaḥ\nyajña-dāna-tapaḥ-karma na tyājyam iti chāpare",
+    "hindi": "।।18.3।।श्रीभगवान् बोले -- कई विद्वान् काम्य-कर्मोंके त्यागको संन्यास कहते हैं और कई विद्वान् सम्पूर्ण कर्मोंके फलके त्यागको त्याग कहते हैं। कई विद्वान् कहते हैं कि कर्मोंको दोषकी तरह छोड़ देना चाहिये और कई विद्वान् कहते हैं कि यज्ञ, दान और तप-रूप कर्मोंका त्याग नहीं करना चाहिये।",
+    "english": "Some sages say that all actions should be abandoned as evil; others declare that works such as sacrifices, gifts, and austerities should not be abandoned."
+  },
+  {
+    "chapter": 18,
+    "verse": 4,
+    "sanskrit": "निश्चयं श्रृणु मे तत्र त्यागे भरतसत्तम।त्यागो हि पुरुषव्याघ्र त्रिविधः संप्रकीर्तितः।।18.4।।",
+    "transliteration": "niśhchayaṁ śhṛiṇu me tatra tyāge bharata-sattama\ntyāgo hi puruṣha-vyāghra tri-vidhaḥ samprakīrtitaḥ",
+    "hindi": "।।18.4।। हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! तू संन्यास और त्याग -- इन दोनोंमेंसे पहले त्यागके विषयमें मेरा निश्चय सुन; क्योंकि हे पुरुषश्रेष्ठ ! त्याग तीन प्रकारका कहा गया है।",
+    "english": "Listen to My decision, O Arjuna, concerning abandonment; for abandonment is declared to be of three kinds."
+  },
+  {
+    "chapter": 18,
+    "verse": 5,
+    "sanskrit": "यज्ञदानतपःकर्म न त्याज्यं कार्यमेव तत्।यज्ञो दानं तपश्चैव पावनानि मनीषिणाम्।।18.5।।",
+    "transliteration": "yajña-dāna-tapaḥ-karma na tyājyaṁ kāryam eva tat\nyajño dānaṁ tapaśh chaiva pāvanāni manīṣhiṇām",
+    "hindi": "।।18.5।।यज्ञ, दान और तपरूप कर्मोंका त्याग नहीं करना चाहिये, प्रत्युत उनको तो करना ही चाहिये क्योंकि यज्ञ, दान और तप -- ये तीनों ही कर्म मनीषियोंको पवित्र करनेवाले हैं।",
+    "english": "(a) The acts of sacrifice, gifts, and austerities should not be relinquished; but should be performed...\n\n(b) ...For sacrifices, gifts, and austerities are the means of purification for the wise."
+  },
+  {
+    "chapter": 18,
+    "verse": 6,
+    "sanskrit": "एतान्यपि तु कर्माणि सङ्गं त्यक्त्वा फलानि च।कर्तव्यानीति मे पार्थ निश्िचतं मतमुत्तमम्।।18.6।।",
+    "transliteration": "etāny api tu karmāṇi saṅgaṁ tyaktvā phalāni cha\nkartavyānīti me pārtha niśhchitaṁ matam uttamam",
+    "hindi": "।।18.6।।हे पार्थ ! (पूर्वोक्त यज्ञ, दान और तप -- ) इन कर्मोंको तथा दूसरे भी कर्मोंको आसक्ति और फलोंका त्याग करके करना चाहिये -- यह मेरा निश्चित किया हुआ उत्तम मत है।",
+    "english": "It is My decided and final view that even these acts should be done, O Arjuna, with relinquishment of attachment and the forsaking of the fruits thereof."
+  },
+  {
+    "chapter": 18,
+    "verse": 7,
+    "sanskrit": "नियतस्य तु संन्यासः कर्मणो नोपपद्यते।मोहात्तस्य परित्यागस्तामसः परिकीर्तितः।।18.7।।",
+    "transliteration": "niyatasya tu sannyāsaḥ karmaṇo nopapadyate\nmohāt tasya parityāgas tāmasaḥ parikīrtitaḥ",
+    "hindi": "।।18.7।।नियत कर्मका तो त्याग करना उचित नहीं है। उसका मोहपूर्वक त्याग करना तामस कहा गया है।",
+    "english": "But the renunciation of obligatory acts is not proper; abandonment of these through delusion is declared to be of a Tamasic nature."
+  },
+  {
+    "chapter": 18,
+    "verse": 8,
+    "sanskrit": "दुःखमित्येव यत्कर्म कायक्लेशभयात्त्यजेत्।स कृत्वा राजसं त्यागं नैव त्यागफलं लभेत्।।18.8।।",
+    "transliteration": "duḥkham ity eva yat karma kāya-kleśha-bhayāt tyajet\nsa kṛitvā rājasaṁ tyāgaṁ naiva tyāga-phalaṁ labhet",
+    "hindi": "।।18.8।।जो कुछ कर्म है, वह दुःखरूप ही है -- ऐसा समझकर कोई शारीरिक क्लेशके भयसे उसका त्याग कर दे, तो वह राजस त्याग करके भी त्यागके फलको नहीं पाता।",
+    "english": "He who renounces acts that are painful out of fear of bodily suffering performs a Rajasika abandonment; however, he does not gain the fruit of such abandonment."
+  },
+  {
+    "chapter": 18,
+    "verse": 9,
+    "sanskrit": "कार्यमित्येव यत्कर्म नियतं क्रियतेऽर्जुन।सङ्गं त्यक्त्वा फलं चैव स त्यागः सात्त्विको मतः।।18.9।।",
+    "transliteration": "kāryam ity eva yat karma niyataṁ kriyate ‘rjuna\nsaṅgaṁ tyaktvā phalaṁ chaiva sa tyāgaḥ sāttviko mataḥ",
+    "hindi": "।।18.9।।हे अर्जुन ! 'केवल कर्तव्यमात्र करना है' -- ऐसा समझकर जो नियत कर्म आसक्ति और फलका त्याग करके किया जाता है, वही सात्त्विक त्याग माना गया है।",
+    "english": "When actions are performed as they ought to be done, O Arjuna, renouncing attachment and the results thereof, such abandonment is regarded as Sattvika."
+  },
+  {
+    "chapter": 18,
+    "verse": 10,
+    "sanskrit": "न द्वेष्ट्यकुशलं कर्म कुशले नानुषज्जते।त्यागी सत्त्वसमाविष्टो मेधावी छिन्नसंशयः।।18.10।।",
+    "transliteration": "na dveṣhṭy akuśhalaṁ karma kuśhale nānuṣhajjate\ntyāgī sattva-samāviṣhṭo medhāvī chhinna-sanśhayaḥ",
+    "hindi": "।।18.10।।जो अकुशल कर्मसे द्वेष नहीं करता और कुशल कर्ममें आसक्त नहीं होता, वह त्यागी, बुद्धिमान्, सन्देहरहित और अपने स्वरूपमें स्थित है।",
+    "english": "One who has abandoned, imbued with Sattva, wise, and whose doubts have been dispelled—such a person neither hates disagreeable acts nor clings to agreeable ones."
+  },
+  {
+    "chapter": 18,
+    "verse": 11,
+    "sanskrit": "न हि देहभृता शक्यं त्यक्तुं कर्माण्यशेषतः।यस्तु कर्मफलत्यागी स त्यागीत्यभिधीयते।।18.11।।",
+    "transliteration": "na hi deha-bhṛitā śhakyaṁ tyaktuṁ karmāṇy aśheṣhataḥ\nyas tu karma-phala-tyāgī sa tyāgīty abhidhīyate",
+    "hindi": "।।18.11।।कारण कि देहधारी मनुष्यके द्वारा सम्पूर्ण कर्मोंका त्याग करना सम्भव नहीं है। इसलिये जो कर्मफलका त्यागी है, वही त्यागी है -- ऐसा कहा जाता है।",
+    "english": "For, it is impossible for one who has a body to completely abandon actions. But he who gives up the results of his works is called the one who has abandoned them."
+  },
+  {
+    "chapter": 18,
+    "verse": 12,
+    "sanskrit": "अनिष्टमिष्टं मिश्रं च त्रिविधं कर्मणः फलम्।भवत्यत्यागिनां प्रेत्य न तु संन्यासिनां क्वचित्।।18.12।।",
+    "transliteration": "aniṣhṭam iṣhṭaṁ miśhraṁ cha tri-vidhaṁ karmaṇaḥ phalam\nbhavaty atyāgināṁ pretya na tu sannyāsināṁ kvachit",
+    "hindi": "।।18.12।।कर्मफलका त्याग न करनेवाले मनुष्योंको कर्मोंका इष्ट, अनिष्ट और मिश्रित -- ऐसे तीन प्रकारका फल मरनेके बाद भी होता है; परन्तु कर्मफलका त्याग करनेवालोंको कहीं भी नहीं होता।",
+    "english": "Undesirable, desirable, and mixed—thus, threefold is the fruit of work that accrues after death to those who have not renounced; but to those who have renounced, none accrues whatsoever."
+  },
+  {
+    "chapter": 18,
+    "verse": 13,
+    "sanskrit": "पञ्चैतानि महाबाहो कारणानि निबोध मे।सांख्ये कृतान्ते प्रोक्तानि सिद्धये सर्वकर्मणाम्।।18.13।।",
+    "transliteration": "pañchaitāni mahā-bāho kāraṇāni nibodha me\nsānkhye kṛitānte proktāni siddhaye sarva-karmaṇām",
+    "hindi": "।।18.13।।हे महाबाहो ! कर्मोंका अन्त करनेवाले सांख्यसिद्धान्तमें सम्पूर्ण कर्मोंकी सिद्धिके लिये ये पाँच कारण बताये गये हैं, इनको तू मेरेसे समझ।",
+    "english": "Learn from Me, O Arjuna, these five causes for the accomplishment of all acts, as described in Sankhya-krtanta—the science of exact understanding of things—for the accomplishment of works."
+  },
+  {
+    "chapter": 18,
+    "verse": 14,
+    "sanskrit": "अधिष्ठानं तथा कर्ता करणं च पृथग्विधम्।विविधाश्च पृथक्चेष्टा दैवं चैवात्र पञ्चमम्।।18.14।।",
+    "transliteration": "adhiṣhṭhānaṁ tathā kartā karaṇaṁ cha pṛithag-vidham\nvividhāśh cha pṛithak cheṣhṭā daivaṁ chaivātra pañchamam",
+    "hindi": "।।18.14।।इसमें (कर्मोंकी सिद्धिमें) अधिष्ठान तथा कर्ता और अनेक प्रकारके करण एवं विविध प्रकारकी अलग-अलग चेष्टाएँ और वैसे ही पाँचवाँ कारण दैव (संस्कार) है।",
+    "english": "The seat of action, the agent, the various kinds of organs, the different and distinctive functions of vital air, and the fifth among these—Divinity—all these."
+  },
+  {
+    "chapter": 18,
+    "verse": 15,
+    "sanskrit": "शरीरवाङ्मनोभिर्यत्कर्म प्रारभते नरः।न्याय्यं वा विपरीतं वा पञ्चैते तस्य हेतवः।।18.15।।",
+    "transliteration": "śharīra-vāṅ-manobhir yat karma prārabhate naraḥ\nnyāyyaṁ vā viparītaṁ vā pañchaite tasya hetavaḥ",
+    "hindi": "।।18.15।।मनुष्य, शरीर वाणी और मनके द्वारा शास्त्रविहित अथवा शास्त्रविरुद्ध जो कुछ भी कर्म आरम्भ करता है, उसके ये (पूर्वोक्त) पाँचों हेतु होते हैं।",
+    "english": "For whatever action a person undertakes with their body, speech, and mind, whether right or wrong, i.e., enjoined or forbidden by the Sastras, the following five are its causes:"
+  },
+  {
+    "chapter": 18,
+    "verse": 16,
+    "sanskrit": "तत्रैवं सति कर्तारमात्मानं केवलं तु यः।पश्यत्यकृतबुद्धित्वान्न स पश्यति दुर्मतिः।।18.16।।",
+    "transliteration": "tatraivaṁ sati kartāram ātmānaṁ kevalaṁ tu yaḥ\npaśhyaty akṛita-buddhitvān na sa paśhyati durmatiḥ",
+    "hindi": "।।18.16।।परन्तु ऐसे पाँच हेतुओंके होनेपर भी जो उस (कर्मोंके) विषयमें केवल (शुद्ध) आत्माको कर्ता मानता है, वह दुर्मति ठीक नहीं समझता; क्योंकि उसकी बुद्धि शुद्ध नहीं है।",
+    "english": "Therefore, he who, due to his uncultivated understanding, perceives only the self as the agent, he of wicked mind does not truly perceive."
+  },
+  {
+    "chapter": 18,
+    "verse": 17,
+    "sanskrit": "यस्य नाहंकृतो भावो बुद्धिर्यस्य न लिप्यते।हत्वापि स इमाँल्लोकान्न हन्ति न निबध्यते।।18.17।।",
+    "transliteration": "yasya nāhankṛito bhāvo buddhir yasya na lipyate\nhatvā ‘pi sa imāl lokān na hanti na nibadhyate",
+    "hindi": "।।18.17।।जिसका अहंकृतभाव नहीं है और जिसकी बुद्धि लिप्त नहीं होती, वह इन सम्पूर्ण प्राणियोंको मारकर भी न मारता है और न बँधता है।",
+    "english": "He who is free from the notion of 'I am the doer,' and whose understanding is not tainted, does not slay, even though he slays all these men, nor is he bound."
+  },
+  {
+    "chapter": 18,
+    "verse": 18,
+    "sanskrit": "ज्ञानं ज्ञेयं परिज्ञाता त्रिविधा कर्मचोदना।करणं कर्म कर्तेति त्रिविधः कर्मसंग्रहः।।18.18।।",
+    "transliteration": "jñānaṁ jñeyaṁ parijñātā tri-vidhā karma-chodanā\nkaraṇaṁ karma karteti tri-vidhaḥ karma-saṅgrahaḥ",
+    "hindi": "।।18.18।।ज्ञान, ज्ञेय और परिज्ञाता -- इन तीनोंसे कर्मप्रेरणा होती है तथा करण, कर्म और कर्ता -- इन तीनोंसे कर्मसंग्रह होता है।",
+    "english": "Knowledge, the object of knowledge, and the knower are the threefold incitements to action. The instrument, the act, and the agent are the threefold constituents of action."
+  },
+  {
+    "chapter": 18,
+    "verse": 19,
+    "sanskrit": "ज्ञानं कर्म च कर्ता च त्रिधैव गुणभेदतः।प्रोच्यते गुणसंख्याने यथावच्छृणु तान्यपि।।18.19।।",
+    "transliteration": "jñānaṁ karma cha kartā cha tridhaiva guṇa-bhedataḥ\nprochyate guṇa-saṅkhyāne yathāvach chhṛiṇu tāny api",
+    "hindi": "।।18.19।।गुणसंख्यान (गुणोंके सम्बन्धसे प्रत्येक पदार्थके भिन्न-भिन्न भेदोंकी गणना करनेवाले) शास्त्रमें गुणोंके भेदसे ज्ञान और कर्म तथा कर्ता तीन-तीन प्रकारसे ही कहे जाते हैं, उनको भी तुम यथार्थरूपसे सुनो।",
+    "english": "Knowledge, action, and agent are declared in the science of the Gunas to be of three kinds, according to the difference in the Gunas. Listen to them also as they are."
+  },
+  {
+    "chapter": 18,
+    "verse": 20,
+    "sanskrit": "सर्वभूतेषु येनैकं भावमव्ययमीक्षते।अविभक्तं विभक्तेषु तज्ज्ञानं विद्धि सात्त्विकम्।।18.20।।",
+    "transliteration": "sarva-bhūteṣhu yenaikaṁ bhāvam avyayam īkṣhate\navibhaktaṁ vibhakteṣhu taj jñānaṁ viddhi sāttvikam",
+    "hindi": "।।18.20।।जिस ज्ञानके द्वारा साधक सम्पूर्ण विभक्त प्राणियोंमें विभागरहित एक अविनाशी भाव-(सत्ता-) को देखता है, उस ज्ञानको तुम सात्त्विक समझो।",
+    "english": "Know that knowledge to be sattvika, by which one sees in all beings an immutable existence, undivided even in the divided."
+  },
+  {
+    "chapter": 18,
+    "verse": 21,
+    "sanskrit": "पृथक्त्वेन तु यज्ज्ञानं नानाभावान्पृथग्विधान्।वेत्ति सर्वेषु भूतेषु तज्ज्ञानं विद्धि राजसम्।।18.21।।",
+    "transliteration": "pṛithaktvena tu yaj jñānaṁ nānā-bhāvān pṛithag-vidhān\nvetti sarveṣhu bhūteṣhu taj jñānaṁ viddhi rājasam",
+    "hindi": "।।18.21।।परन्तु जो ज्ञान अर्थात् जिस ज्ञानके द्वारा मनुष्य सम्पूर्ण प्राणियोंमें अलग-अलग अनेक भावोंको अलग-अलग रूपसे जानता है, उस ज्ञानको तुम राजस समझो।",
+    "english": "But that knowledge which sees all beings, due to their individual nature, as distinct entities—know that knowledge to be Rajasic."
+  },
+  {
+    "chapter": 18,
+    "verse": 22,
+    "sanskrit": "यत्तु कृत्स्नवदेकस्मिन्कार्ये सक्तमहैतुकम्।अतत्त्वार्थवदल्पं च तत्तामसमुदाहृतम्।।18.22।।",
+    "transliteration": "yat tu kṛitsna-vad ekasmin kārye saktam ahaitukam\natattvārtha-vad alpaṁ cha tat tāmasam udāhṛitam",
+    "hindi": "।।18.22।।किंतु जो (ज्ञान) एक कार्यरूप शरीरमें ही सम्पूर्णके तरह आसक्त है तथा जो युक्तिरहित, वास्तविक ज्ञानसे रहित और तुच्छ है, वह तामस कहा गया है।",
+    "english": "But that knowledge is declared to be Tamasika which clings to one single act as if it were the whole, which is not based on reason, and which is false and insignificant."
+  },
+  {
+    "chapter": 18,
+    "verse": 23,
+    "sanskrit": "नियतं सङ्गरहितमरागद्वेषतः कृतम्।अफलप्रेप्सुना कर्म यत्तत्सात्त्विकमुच्यते।।18.23।।",
+    "transliteration": "niyataṁ saṅga-rahitam arāga-dveṣhataḥ kṛitam\naphala-prepsunā karma yat tat sāttvikam uchyate",
+    "hindi": "।।18.23।।जो कर्म शास्त्रविधिसे नियत किया हुआ और कर्तृत्वाभिमानसे रहित हो तथा फलेच्छारहित मनुष्यके द्वारा बिना राग-द्वेषके किया हुआ हो, वह सात्त्विक कहा जाता है।",
+    "english": "That obligatory act is said to be Sattvika, which is done without attachment, without desire or aversion, and by one who seeks no fruit."
+  },
+  {
+    "chapter": 18,
+    "verse": 24,
+    "sanskrit": "यत्तु कामेप्सुना कर्म साहङ्कारेण वा पुनः।क्रियते बहुलायासं तद्राजसमुदाहृतम्।।18.24।।",
+    "transliteration": "yat tu kāmepsunā karma sāhankāreṇa vā punaḥ\nkriyate bahulāyāsaṁ tad rājasam udāhṛitam",
+    "hindi": "।।18.24।।परन्तु जो कर्म भोगोंको चाहनेवाले मनुष्यके द्वारा अहंकार अथवा परिश्रमपूर्वक किया जाता है, वह राजस कहा गया है।",
+    "english": "But that act is said to be Rajasic, which is performed with great effort by one who seeks to gratify their desires and under the prompting of egoism."
+  },
+  {
+    "chapter": 18,
+    "verse": 25,
+    "sanskrit": "अनुबन्धं क्षयं हिंसामनपेक्ष्य च पौरुषम्।मोहादारभ्यते कर्म यत्तत्तामसमुच्यते।।18.25।।",
+    "transliteration": "anubandhaṁ kṣhayaṁ hinsām anapekṣhya cha pauruṣham\nmohād ārabhyate karma yat tat tāmasam uchyate",
+    "hindi": "।।18.25।।जो कर्म परिणाम, हानि, हिंसा और सामर्थ्यको न देखकर मोहपूर्वक आरम्भ किया जाता है, वह तामस कहा जाता है।",
+    "english": "That act is said to be Tamasika which is undertaken through delusion, without regard to consequences, loss, injury, and one's own capacity."
+  },
+  {
+    "chapter": 18,
+    "verse": 26,
+    "sanskrit": "मुक्तसङ्गोऽनहंवादी धृत्युत्साहसमन्वितः।सिद्ध्यसिद्ध्योर्निर्विकारः कर्ता सात्त्विक उच्यते।।18.26।।",
+    "transliteration": "mukta-saṅgo ‘nahaṁ-vādī dhṛity-utsāha-samanvitaḥ\nsiddhy-asiddhyor nirvikāraḥ kartā sāttvika uchyate",
+    "hindi": "।।18.26।।जो कर्ता रागरहित, अनहंवादी, धैर्य और उत्साहयुक्त तथा सिद्धि और असिद्धिमें निर्विकार है, वह सात्त्विक कहा जाता है।",
+    "english": "That agent is said to be Sattvika, who is free from attachment, who does not boast of himself, who is endowed with steadiness and zeal, and who is unaffected by success and failure."
+  },
+  {
+    "chapter": 18,
+    "verse": 27,
+    "sanskrit": "रागी कर्मफलप्रेप्सुर्लुब्धो हिंसात्मकोऽशुचिः।हर्षशोकान्वितः कर्ता राजसः परिकीर्तितः।।18.27।।",
+    "transliteration": "rāgī karma-phala-prepsur lubdho hinsātmako ‘śhuchiḥ\nharṣha-śhokānvitaḥ kartā rājasaḥ parikīrtitaḥ",
+    "hindi": "।।18.27।।जो कर्ता रागी, कर्मफलकी इच्छावाला, लोभी, हिंसाके स्वभाववाला, अशुद्ध और हर्षशोकसे युक्त है, वह राजस कहा गया है।",
+    "english": "That doer is called Rajasika who is passionate, who seeks the fruits of his actions, who is greedy, harmful, and impure, and who is swayed by delight and grief."
+  },
+  {
+    "chapter": 18,
+    "verse": 28,
+    "sanskrit": "अयुक्तः प्राकृतः स्तब्धः शठो नैष्कृतिकोऽलसः।विषादी दीर्घसूत्री च कर्ता तामस उच्यते।।18.28।।",
+    "transliteration": "ayuktaḥ prākṛitaḥ stabdhaḥ śhaṭho naiṣhkṛitiko ‘lasaḥ\nviṣhādī dīrgha-sūtrī cha kartā tāmasa uchyate",
+    "hindi": "।।18.28।।जो कर्ता असावधान, अशिक्षित, ऐंठ-अकड़वाला, जिद्दी, उपकारीका अपकार करनेवाला, आलसी, विषादी और दीर्घसूत्री है, वह तामस कहा जाता है।",
+    "english": "That doer is said to be Tamasika who is unqualified, unrefined, obstinate, depraved, dishonest, indolent, despondent, and lethargic."
+  },
+  {
+    "chapter": 18,
+    "verse": 29,
+    "sanskrit": "बुद्धेर्भेदं धृतेश्चैव गुणतस्त्रिविधं श्रृणु।प्रोच्यमानमशेषेण पृथक्त्वेन धनञ्जय।।18.29।।",
+    "transliteration": "buddher bhedaṁ dhṛiteśh chaiva guṇatas tri-vidhaṁ śhṛiṇu\nprochyamānam aśheṣheṇa pṛithaktvena dhanañjaya",
+    "hindi": "।।18.29।।हे धनञ्जय ! अब तू गुणोंके अनुसार बुद्धि और धृतिके भी तीन प्रकारके भेद अलग-अलगरूपसे सुन, जो कि मेरे द्वारा पूर्णरूपसे कहे जा रहे हैं।",
+    "english": "Hear now, O Arjuna, the threefold division of Buddhi (reason) and Dhrti (fortitude) according to the Gunas, to be fully and severally set forth."
+  },
+  {
+    "chapter": 18,
+    "verse": 30,
+    "sanskrit": "प्रवृत्तिं च निवृत्तिं च कार्याकार्ये भयाभये।बन्धं मोक्षं च या वेत्ति बुद्धिः सा पार्थ सात्त्विकी।।18.30।।",
+    "transliteration": "pravṛittiṁ cha nivṛittiṁ cha kāryākārye bhayābhaye\nbandhaṁ mokṣhaṁ cha yā vetti buddhiḥ sā pārtha sāttvikī",
+    "hindi": "।।18.30।।हे पृथानन्दन ! जो बुद्धि प्रवृत्ति और निवृत्तिको, कर्तव्य और अकर्तव्यको, भय और अभयको तथा बन्धन और मोक्षको जानती है, वह बुद्धि सात्त्विकी है।",
+    "english": "That Buddhi, O Arjuna, which knows activity and renunciation, what should be done and what should not be done, fear and fearlessness, bondage and release—that Buddhi is Sattvika."
+  },
+  {
+    "chapter": 18,
+    "verse": 31,
+    "sanskrit": "यया धर्ममधर्मं च कार्यं चाकार्यमेव च।अयथावत्प्रजानाति बुद्धिः सा पार्थ राजसी।।18.31।।",
+    "transliteration": "yayā dharmam adharmaṁ cha kāryaṁ chākāryam eva cha\nayathāvat prajānāti buddhiḥ sā pārtha rājasī",
+    "hindi": "।।18.31।।हे पार्थ ! मनुष्य जिसके द्वारा धर्म और अधर्मको, कर्तव्य और अकर्तव्यको भी ठीक तरहसे नहीं जानता, वह बुद्धि राजसी है।",
+    "english": "The Buddhi that gives an erroneous knowledge of Dharma and Adharma (its opposite) and also of what should be done and what should not be done, O Arjuna, is Rajasic."
+  },
+  {
+    "chapter": 18,
+    "verse": 32,
+    "sanskrit": "अधर्मं धर्ममिति या मन्यते तमसाऽऽवृता।सर्वार्थान्विपरीतांश्च बुद्धिः सा पार्थ तामसी।।18.32।।",
+    "transliteration": "adharmaṁ dharmam iti yā manyate tamasāvṛitā\nsarvārthān viparītānśh cha buddhiḥ sā pārtha tāmasī",
+    "hindi": "।।18.32।।हे पृथानन्दन ! तमोगुणसे घिरी हुई जो बुद्धि अधर्मको धर्म और सम्पूर्ण चीजोंको उलटा मान लेती है, वह तामसी है।",
+    "english": "That Buddhi, O Arjuna, which, enveloped in darkness, regards Adharma as Dharma and reverses every value, is Tamasika."
+  },
+  {
+    "chapter": 18,
+    "verse": 33,
+    "sanskrit": "धृत्या यया धारयते मनःप्राणेन्द्रियक्रियाः।योगेनाव्यभिचारिण्या धृतिः सा पार्थ सात्त्विकी।।18.33।।",
+    "transliteration": "dhṛityā yayā dhārayate manaḥ-prāṇendriya-kriyāḥ\nyogenāvyabhichāriṇyā dhṛitiḥ sā pārtha sāttvikī",
+    "hindi": "।।18.33।।हे पार्थ ! समतासे युक्त जिस अव्यभिचारिणी धृतिके द्वारा मनुष्य मन, प्राण और इन्द्रियोंकी क्रियाओंको धारण करता है, वह धृति सात्त्विकी है।",
+    "english": "That fortitude, by which one maintains the unwavering activities of the mind and vital force, and these sense-organs, through yoga—that fortitude is of the nature of sattva."
+  },
+  {
+    "chapter": 18,
+    "verse": 34,
+    "sanskrit": "यया तु धर्मकामार्थान् धृत्या धारयतेऽर्जुन।प्रसङ्गेन फलाकाङ्क्षी धृतिः सा पार्थ राजसी।।18.34।।",
+    "transliteration": "yayā tu dharma-kāmārthān dhṛityā dhārayate ‘rjuna\nprasaṅgena phalākāṅkṣhī dhṛitiḥ sā pārtha rājasī",
+    "hindi": "।।18.34।।हे पृथानन्दन अर्जुन ! फलकी इच्छावाला मनुष्य जिस धृतिके द्वारा धर्म, काम (भोग) और अर्थको अत्यन्त आसक्तिपूर्वक धारण करता है, वह धृति राजसी है।",
+    "english": "That dhṛti, O Arjuna, by which one, who is desirous of fruits, longs for them with intense attachment and holds fast to duty, desire, and wealth—that dhṛti is rajasika."
+  },
+  {
+    "chapter": 18,
+    "verse": 35,
+    "sanskrit": "यया स्वप्नं भयं शोकं विषादं मदमेव च।न विमुञ्चति दुर्मेधा धृतिः सा पार्थ तामसी।।18.35।।",
+    "transliteration": "yayā svapnaṁ bhayaṁ śhokaṁ viṣhādaṁ madam eva cha\nna vimuñchati durmedhā dhṛitiḥ sā pārtha tāmasī",
+    "hindi": "।।18.35।।हे पार्थ ! दुष्ट बुद्धिवाला मनुष्य जिस धृतिके द्वारा निद्रा, भय, चिन्ता, दुःख और घमण्डको भी नहीं छोड़ता, वह धृति तामसी है।",
+    "english": "That Dhrti, by which a foolish person does not give up sleep, fear, grief, depression, and passion, O Arjuna, is of the nature of Tamas."
+  },
+  {
+    "chapter": 18,
+    "verse": 36,
+    "sanskrit": "सुखं त्विदानीं त्रिविधं श्रृणु मे भरतर्षभ।अभ्यासाद्रमते यत्र दुःखान्तं च निगच्छति।।18.36।।",
+    "transliteration": "sukhaṁ tv idānīṁ tri-vidhaṁ śhṛiṇu me bharatarṣhabha\nabhyāsād ramate yatra duḥkhāntaṁ cha nigachchhati\n yat tad agre viṣham iva pariṇāme ‘mṛitopamam\ntat sukhaṁ sāttvikaṁ proktam ātma-buddhi-prasāda-jam",
+    "hindi": "।।18.36।।हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! अब तीन प्रकारके सुखको भी तुम मेरेसे सुनो। जिसमें अभ्याससे रमण होता है और जिससे दुःखोंका अन्त हो जाता है, ऐसा वह परमात्मविषयक बुद्धिकी प्रसन्नतासे पैदा होनेवाला जो सुख (सांसारिक आसक्तिके कारण) आरम्भमें विषकी तरह और परिणाममें अमृतकी तरह होता है, वह सुख सात्त्विक कहा गया है।",
+    "english": "Now hear from Me, O Arjuna, the threefold division of pleasure৷৷ that in which one rejoices through long practice and in which one comes to the end of pain."
+  },
+  {
+    "chapter": 18,
+    "verse": 37,
+    "sanskrit": "यत्तदग्रे विषमिव परिणामेऽमृतोपमम्।तत्सुखं सात्त्विकं प्रोक्तमात्मबुद्धिप्रसादजम्।।18.37।।",
+    "transliteration": "yat  tad agre    viṣam   iva pariṇāme    'mṛtopamam  tat sukhaṁ  sāttvikaṁ   proktam ātma-buddhi-prasāda-jam",
+    "hindi": "।।18.37।।हे भरतवंशियोंमें श्रेष्ठ अर्जुन ! अब तीन प्रकारके सुखको भी तुम मेरेसे सुनो। जिसमें अभ्याससे रमण होता है और जिससे दुःखोंका अन्त हो जाता है, ऐसा वह परमात्मविषयक बुद्धिकी प्रसन्नतासे पैदा होनेवाला जो सुख (सांसारिक आसक्तिके कारण) आरम्भमें विषकी तरह और परिणाममें अमृतकी तरह होता है, वह सुख सात्त्विक कहा गया है।",
+    "english": "That which, at first, is like a poison but becomes like an elixir in the end, born from the serene state of mind focused on the Self—such pleasure is said to be Sattvika."
+  },
+  {
+    "chapter": 18,
+    "verse": 38,
+    "sanskrit": "विषयेन्द्रियसंयोगाद्यत्तदग्रेऽमृतोपमम्।परिणामे विषमिव तत्सुखं राजसं स्मृतम्।।18.38।।",
+    "transliteration": "viṣhayendriya-sanyogād yat tad agre ’mṛitopamam\npariṇāme viṣham iva tat sukhaṁ rājasaṁ smṛitam",
+    "hindi": "।।18.38।।जो सुख इन्द्रियों और विषयोंके संयोगसे आरम्भमें अमृतकी तरह और परिणाममें विषकी तरह होता है, वह सुख राजस कहा गया है।",
+    "english": "That pleasure which arises from the contact of senses with their objects, which is like elixir at first but like poison in the end, is said to be Rajasic."
+  },
+  {
+    "chapter": 18,
+    "verse": 39,
+    "sanskrit": "यदग्रे चानुबन्धे च सुखं मोहनमात्मनः।निद्रालस्यप्रमादोत्थं तत्तामसमुदाहृतम्।।18.39।।",
+    "transliteration": "yad agre chānubandhe cha sukhaṁ mohanam ātmanaḥ\nnidrālasya-pramādotthaṁ tat tāmasam udāhṛitam",
+    "hindi": "।।18.39।।निद्रा, आलस्य और प्रमादसे उत्पन्न होनेवाला जो सुख आरम्भमें और परिणाममें अपनेको मोहित करनेवाला है, वह सुख तामस कहा गया है।",
+    "english": "That pleasure which, at the beginning and end, deludes the self, through sleep, sloth, and error, is declared to be tamasic."
+  },
+  {
+    "chapter": 18,
+    "verse": 40,
+    "sanskrit": "न तदस्ति पृथिव्यां वा दिवि देवेषु वा पुनः।सत्त्वं प्रकृतिजैर्मुक्तं यदेभिः स्यात्ित्रभिर्गुणैः।।18.40।।",
+    "transliteration": "na tad asti pṛithivyāṁ vā divi deveṣhu vā punaḥ\nsattvaṁ prakṛiti-jair muktaṁ yad ebhiḥ syāt tribhir guṇaiḥ",
+    "hindi": "।।18.40।।पृथ्वीमें या स्वर्गमें अथवा देवताओंमें तथा इनके सिवाय और कहीं भी वह ऐसी कोई वस्तु नहीं है, जो प्रकृतिसे उत्पन्न इन तीनों गुणोंसे रहित हो।",
+    "english": "There is no creature, on earth or among the gods in heaven, that is exempt from these three Gunas born of Prakrti."
+  },
+  {
+    "chapter": 18,
+    "verse": 41,
+    "sanskrit": "ब्राह्मणक्षत्रियविशां शूद्राणां च परंतप।कर्माणि प्रविभक्तानि स्वभावप्रभवैर्गुणैः।।18.41।।",
+    "transliteration": "brāhmaṇa-kṣhatriya-viśhāṁ śhūdrāṇāṁ cha parantapa\nkarmāṇi pravibhaktāni svabhāva-prabhavair guṇaiḥ",
+    "hindi": "।।18.41।।हे परंतप ! ब्राह्मण, क्षत्रिय, वैश्य और शूद्रोंके कर्म स्वभावसे उत्पन्न हुए तीनों गुणोंके द्वारा विभक्त किये गये हैं।",
+    "english": "The duties of the Brahmanas, Ksatriyas, Vaisyas, and Sudras are clearly divided, O Arjuna, according to their Gunas, born of their nature."
+  },
+  {
+    "chapter": 18,
+    "verse": 42,
+    "sanskrit": "शमो दमस्तपः शौचं क्षान्तिरार्जवमेव च।ज्ञानं विज्ञानमास्तिक्यं ब्रह्मकर्म स्वभावजम्।।18.42।।",
+    "transliteration": "śhamo damas tapaḥ śhauchaṁ kṣhāntir ārjavam eva cha\njñānaṁ vijñānam āstikyaṁ brahma-karma svabhāva-jam",
+    "hindi": "।।18.42।।मनका निग्रह करना इन्द्रियोंको वशमें करना; धर्मपालनके लिये कष्ट सहना; बाहर-भीतरसे शुद्ध रहना; दूसरोंके अपराधको क्षमा करना; शरीर, मन आदिमें सरलता रखना; वेद, शास्त्र आदिका ज्ञान होना; यज्ञविधिको अनुभवमें लाना; और परमात्मा, वेद आदिमें आस्तिक भाव रखना -- ये सब-के-सब ब्राह्मणके स्वाभाविक कर्म हैं।",
+    "english": "The control of the senses and mind, austerity, purity, forbearance, uprightness, knowledge, special knowledge, and faith—all these constitute the duty of a Brahmana, born of his inherent nature."
+  },
+  {
+    "chapter": 18,
+    "verse": 43,
+    "sanskrit": "शौर्यं तेजो धृतिर्दाक्ष्यं युद्धे चाप्यपलायनम्।दानमीश्वरभावश्च क्षात्रं कर्म स्वभावजम्।।18.43।।",
+    "transliteration": "śhauryaṁ tejo dhṛitir dākṣhyaṁ yuddhe chāpy apalāyanam\ndānam īśhvara-bhāvaśh cha kṣhātraṁ karma svabhāva-jam",
+    "hindi": "।।18.43।।शूरवीरता, तेज, धैर्य, प्रजाके संचालन आदिकी विशेष चतुरता, युद्धमें कभी पीठ न दिखाना, दान करना और शासन करनेका भाव -- ये सबकेसब क्षत्रियके स्वाभाविक कर्म हैं।",
+    "english": "Valor, invincibility, steadiness, dexterity, and not fleeing in battle, generosity, and regality are the duties of a Kshatriya, born of his inherent nature."
+  },
+  {
+    "chapter": 18,
+    "verse": 44,
+    "sanskrit": "कृषिगौरक्ष्यवाणिज्यं वैश्यकर्म स्वभावजम्।परिचर्यात्मकं कर्म शूद्रस्यापि स्वभावजम्।।18.44।।",
+    "transliteration": "kṛiṣhi-gau-rakṣhya-vāṇijyaṁ vaiśhya-karma svabhāva-jam\nparicharyātmakaṁ karma śhūdrasyāpi svabhāva-jam",
+    "hindi": "।।18.44।।खेती करना, गायोंकी रक्षा करना और शुद्ध व्यापार करना -- ये सब-के-सब वैश्यके स्वाभाविक कर्म हैं, तथा चारों वर्णोंकी सेवा करना शूद्रका भी स्वाभाविक कर्म है।",
+    "english": "Agriculture, cattle-breeding, and trade are the duties of the Vaisya, born of their nature. And the duty of a Sudra is one of service, born of their nature."
+  },
+  {
+    "chapter": 18,
+    "verse": 45,
+    "sanskrit": "स्वे स्वे कर्मण्यभिरतः संसिद्धिं लभते नरः।स्वकर्मनिरतः सिद्धिं यथा विन्दति तच्छृणु।।18.45।।",
+    "transliteration": "sve sve karmaṇy abhirataḥ sansiddhiṁ labhate naraḥ\nsva-karma-nirataḥ siddhiṁ yathā vindati tach chhṛiṇu",
+    "hindi": "।।18.45।।अपने-अपने कर्ममें तत्परतापूर्वक लगा हुआ मनुष्य सम्यक् सिद्धि-(परमात्मा-)को प्राप्त कर लेता है। अपने कर्ममें लगा हुआ मनुष्य जिस प्रकार सिद्धिको प्राप्त होता है? उस प्रकारको तू मेरेसे सुन।",
+    "english": "Devoting oneself to one's duty, one attains perfection. Hear now how one devoted to their own duty attains perfection."
+  },
+  {
+    "chapter": 18,
+    "verse": 46,
+    "sanskrit": "यतः प्रवृत्तिर्भूतानां येन सर्वमिदं ततम्।स्वकर्मणा तमभ्यर्च्य सिद्धिं विन्दति मानवः।।18.46।।",
+    "transliteration": "yataḥ pravṛittir bhūtānāṁ yena sarvam idaṁ tatam\nsva-karmaṇā tam abhyarchya siddhiṁ vindati mānavaḥ",
+    "hindi": "।।18.46।।जिस परमात्मासे सम्पूर्ण प्राणियोंकी उत्पत्ति होती है और जिससे यह सम्पूर्ण संसार व्याप्त है, उस परमात्माका अपने कर्मके द्वारा पूजन करके मनुष्य सिद्धिको प्राप्त हो जाता है।",
+    "english": "From whom all beings arise and by whom all this is pervaded—by worshipping Him with one's own duty, one reaches perfection."
+  },
+  {
+    "chapter": 18,
+    "verse": 47,
+    "sanskrit": "श्रेयान्स्वधर्मो विगुणः परधर्मात्स्वनुष्ठितात्।स्वभावनियतं कर्म कुर्वन्नाप्नोति किल्बिषम्।।18.47।।",
+    "transliteration": "śhreyān swa-dharmo viguṇaḥ para-dharmāt sv-anuṣhṭhitāt\nsvabhāva-niyataṁ karma kurvan nāpnoti kilbiṣham",
+    "hindi": "।।18.47।।अच्छी तरहसे अनुष्ठान किये हुए परधर्मसे गुणरहित अपना धर्म श्रेष्ठ है। कारण कि स्वभावसे नियत किये हुए स्वधर्मरूप कर्मको करता हुआ मनुष्य पापको प्राप्त नहीं होता।",
+    "english": "Better is one's own duty, though ill done, than the duty of another, though well-performed. When one does the duty ordained by their own nature, they incur no stain."
+  },
+  {
+    "chapter": 18,
+    "verse": 48,
+    "sanskrit": "सहजं कर्म कौन्तेय सदोषमपि न त्यजेत्।सर्वारम्भा हि दोषेण धूमेनाग्निरिवावृताः।।18.48।।",
+    "transliteration": "saha-jaṁ karma kaunteya sa-doṣham api na tyajet\nsarvārambhā hi doṣheṇa dhūmenāgnir ivāvṛitāḥ",
+    "hindi": "।।18.48।।हे कुन्तीनन्दन ! दोषयुक्त होनेपर भी सहज कर्मका त्याग नहीं करना चाहिये; क्योंकि सम्पूर्ण कर्म धुएँसे अग्निकी तरह किसी-न-किसी दोषसे युक्त हैं।",
+    "english": "One should not relinquish one's work, O Arjuna, though it may be imperfect; for, all endeavors are enveloped by imperfections as fire is by smoke."
+  },
+  {
+    "chapter": 18,
+    "verse": 49,
+    "sanskrit": "असक्तबुद्धिः सर्वत्र जितात्मा विगतस्पृहः।नैष्कर्म्यसिद्धिं परमां संन्यासेनाधिगच्छति।।18.49।।",
+    "transliteration": "asakta-buddhiḥ sarvatra jitātmā vigata-spṛihaḥ\nnaiṣhkarmya-siddhiṁ paramāṁ sannyāsenādhigachchhati",
+    "hindi": "।।18.49।।जिसकी बुद्धि सब जगह आसक्तिरहित है, जिसने शरीरको वशमें कर रखा है, जो स्पृहारहित है, वह मनुष्य सांख्ययोगके द्वारा नैष्कर्म्य-सिद्धिको प्राप्त हो जाता है।",
+    "english": "He whose understanding is unattached on all sides, whose self is controlled, who is free from desires—he attains the supreme perfection transcending all activity through renunciation."
+  },
+  {
+    "chapter": 18,
+    "verse": 50,
+    "sanskrit": "सिद्धिं प्राप्तो यथा ब्रह्म तथाप्नोति निबोध मे।समासेनैव कौन्तेय निष्ठा ज्ञानस्य या परा।।18.50।।",
+    "transliteration": "siddhiṁ prāpto yathā brahma tathāpnoti nibodha me\nsamāsenaiva kaunteya niṣhṭhā jñānasya yā parā",
+    "hindi": "।।18.50।।हे कौन्तेय ! सिद्धि-(अन्तःकरणकी शुद्धि-) को प्राप्त हुआ साधक ब्रह्मको, जो कि ज्ञानकी परा निष्ठा है, जिस प्रकारसे प्राप्त होता है, उस प्रकारको तुम मुझसे संक्षेपमें ही समझो।",
+    "english": "Learn from me, O Arjuna, in brief how one who has attained perfection attains the Brahman—the supreme consummation of knowledge."
+  },
+  {
+    "chapter": 18,
+    "verse": 51,
+    "sanskrit": "बुद्ध्या विशुद्धया युक्तो धृत्याऽऽत्मानं नियम्य च।शब्दादीन् विषयांस्त्यक्त्वा रागद्वेषौ व्युदस्य च।।18.51।।",
+    "transliteration": "buddhyā viśhuddhayā yukto dhṛityātmānaṁ niyamya cha\nśhabdādīn viṣhayāns tyaktvā rāga-dveṣhau vyudasya cha",
+    "hindi": "।।18.51।।जो विशुद्ध (सात्त्विकी) बुद्धिसे युक्त, वैराग्यके आश्रित, एकान्तका सेवन करनेवाला और नियमित भोजन करनेवाला साधक धैर्यपूर्वक इन्द्रियोंका नियमन करके, शरीर-वाणी-मनको वशमें करके, शब्दादि विषयोंका त्याग करके और राग-द्वेषको छोड़कर निरन्तर ध्यानयोगके परायण हो जाता है, वह अहंकार, बल, दर्प, काम, क्रोध और परिग्रहका त्याग करके एवं निर्मम तथा शान्त होकर ब्रह्मप्राप्तिका पात्र हो जाता है।",
+    "english": "Endowed with a purified understanding, subduing the mind with steadiness, relinquishing sound and other objects of the senses and casting aside love and hate;"
+  },
+  {
+    "chapter": 18,
+    "verse": 52,
+    "sanskrit": "विविक्तसेवी लघ्वाशी यतवाक्कायमानसः।ध्यानयोगपरो नित्यं वैराग्यं समुपाश्रितः।।18.52।।",
+    "transliteration": "vivikta-sevī laghv-āśhī yata-vāk-kāya-mānasaḥ\ndhyāna-yoga-paro nityaṁ vairāgyaṁ samupāśhritaḥ",
+    "hindi": "।।18.52।।जो विशुद्ध (सात्त्विकी) बुद्धिसे युक्त, वैराग्यके आश्रित, एकान्तका सेवन करनेवाला और नियमित भोजन करनेवाला साधक धैर्यपूर्वक इन्द्रियोंका नियमन करके, शरीर-वाणी-मनको वशमें करके, शब्दादि विषयोंका त्याग करके और राग-द्वेषको छोड़कर निरन्तर ध्यानयोगके परायण हो जाता है, वह अहंकार, बल, दर्प, काम, क्रोध और परिग्रहका त्याग करके एवं निर्मम तथा शान्त होकर ब्रह्मप्राप्तिका पात्र हो जाता है।",
+    "english": "Resorting to solitude, eating sparingly, restraining speech, body, and mind, ever engaged in the yoga of meditation and taking refuge in dispassion;"
+  },
+  {
+    "chapter": 18,
+    "verse": 53,
+    "sanskrit": "अहङ्कारं बलं दर्पं कामं क्रोधं परिग्रहम्।विमुच्य निर्ममः शान्तो ब्रह्मभूयाय कल्पते।।18.53।।",
+    "transliteration": "ahankāraṁ balaṁ darpaṁ kāmaṁ krodhaṁ parigraham\nvimuchya nirmamaḥ śhānto brahma-bhūyāya kalpate",
+    "hindi": "।।18.53।।जो विशुद्ध (सात्त्विकी) बुद्धिसे युक्त, वैराग्यके आश्रित, एकान्तका सेवन करनेवाला और नियमित भोजन करनेवाला साधक धैर्यपूर्वक इन्द्रियोंका नियमन करके, शरीर-वाणी-मनको वशमें करके, शब्दादि विषयोंका त्याग करके और राग-द्वेषको छोड़कर निरन्तर ध्यानयोगके परायण हो जाता है, वह अहंकार, बल, दर्प, काम, क्रोध और परिग्रहका त्याग करके एवं निर्मम तथा शान्त होकर ब्रह्मप्राप्तिका पात्र हो जाता है।",
+    "english": "Forsaking egoism, power, pride, desire, wrath, and possessions, with no feeling of 'mine' and tranquil, he becomes worthy of the state of Brahman."
+  },
+  {
+    "chapter": 18,
+    "verse": 54,
+    "sanskrit": "ब्रह्मभूतः प्रसन्नात्मा न शोचति न काङ्क्षति।समः सर्वेषु भूतेषु मद्भक्तिं लभते पराम्।।18.54।।",
+    "transliteration": "brahma-bhūtaḥ prasannātmā na śhochati na kāṅkṣhati\nsamaḥ sarveṣhu bhūteṣhu mad-bhaktiṁ labhate parām",
+    "hindi": "।।18.54।।वह ब्रह्मभूत-अवस्थाको प्राप्त प्रसन्न मनवाला साधक न तो किसीके लिये शोक करता है और न किसीकी इच्छा करता है। ऐसा सम्पूर्ण प्राणियोंमें समभाववाला साधक मेरी पराभक्तिको प्राप्त हो जाता है।",
+    "english": "Having realized the state of Brahman, tranquil, he neither grieves nor craves. Regarding all beings alike, he attains supreme devotion to Me."
+  },
+  {
+    "chapter": 18,
+    "verse": 55,
+    "sanskrit": "भक्त्या मामभिजानाति यावान्यश्चास्मि तत्त्वतः।ततो मां तत्त्वतो ज्ञात्वा विशते तदनन्तरम्।।18.55।।",
+    "transliteration": "bhaktyā mām abhijānāti yāvān yaśh chāsmi tattvataḥ\ntato māṁ tattvato jñātvā viśhate tad-anantaram",
+    "hindi": "।।18.55।।उस पराभक्तिसे मेरेको, मैं जितना हूँ और जो हूँ -- इसको तत्त्वसे जान लेता है तथा मेरेको तत्त्वसे जानकर फिर तत्काल मेरेमें प्रविष्ट हो जाता है।",
+    "english": "Through devotion, he comes to know Me fully—who and what I am in reality, who I am and how I am. Knowing Me thus in truth, he forthwith enters into Me."
+  },
+  {
+    "chapter": 18,
+    "verse": 56,
+    "sanskrit": "सर्वकर्माण्यपि सदा कुर्वाणो मद्व्यपाश्रयः।मत्प्रसादादवाप्नोति शाश्वतं पदमव्ययम्।।18.56।।",
+    "transliteration": "sarva-karmāṇy api sadā kurvāṇo mad-vyapāśhrayaḥ\nmat-prasādād avāpnoti śhāśhvataṁ padam avyayam",
+    "hindi": "।।18.56।।मेरा आश्रय लेनेवाला भक्त सदा सब कर्म करता हुआ भी मेरी कृपासे शाश्वत अविनाशी पदको प्राप्त हो जाता है।",
+    "english": "Taking refuge in Me and performing all works constantly, one, by My grace, attains the eternal and immutable abode."
+  },
+  {
+    "chapter": 18,
+    "verse": 57,
+    "sanskrit": "चेतसा सर्वकर्माणि मयि संन्यस्य मत्परः।बुद्धियोगमुपाश्रित्य मच्चित्तः सततं भव।।18.57।।",
+    "transliteration": "chetasā sarva-karmāṇi mayi sannyasya mat-paraḥ\nbuddhi-yogam upāśhritya mach-chittaḥ satataṁ bhava",
+    "hindi": "।।18.57।।चित्तसे सम्पूर्ण कर्म मुझमें अर्पण करके, मेरे परायण होकर तथा समताका आश्रय लेकर निरन्तर मुझमें चित्तवाला हो जा।",
+    "english": "Surrender all your actions to Me with your mind, keep Me as your goal, and practice Buddhi-yoga, focusing your thoughts on Me always."
+  },
+  {
+    "chapter": 18,
+    "verse": 58,
+    "sanskrit": "मच्चित्तः सर्वदुर्गाणि मत्प्रसादात्तरिष्यसि।अथ चेत्त्वमहङ्कारान्न श्रोष्यसि विनङ्क्ष्यसि।।18.58।।",
+    "transliteration": "mach-chittaḥ sarva-durgāṇi mat-prasādāt tariṣhyasi\natha chet tvam ahankārān na śhroṣhyasi vinaṅkṣhyasi",
+    "hindi": "।।18.58।।मेरेमें चित्तवाला होकर तू मेरी कृपासे सम्पूर्ण विघ्नोंको तर जायगा और यदि तू अहंकारके कारण मेरी बात नहीं सुनेगा तो तेरा पतन हो जायगा।",
+    "english": "Focusing your thoughts on Me, you shall, by My grace, cross over all difficulties. If, however, out of self-conceit, you do not heed Me, you will perish."
+  },
+  {
+    "chapter": 18,
+    "verse": 59,
+    "sanskrit": "यदहङ्कारमाश्रित्य न योत्स्य इति मन्यसे।मिथ्यैष व्यवसायस्ते प्रकृतिस्त्वां नियोक्ष्यति।।18.59।।",
+    "transliteration": "yad ahankāram āśhritya na yotsya iti manyase\nmithyaiṣha vyavasāyas te prakṛitis tvāṁ niyokṣhyati",
+    "hindi": "।।18.59।।अहंकारका आश्रय लेकर तू जो ऐसा मान रहा है कि मैं युद्ध नहीं करूँगा, तेरा यह निश्चय मिथ्या (झूठा) है; क्योंकि तेरी क्षात्र-प्रकृति तेरेको युद्धमें लगा देगी।",
+    "english": "If, in your self-conceit, you think, 'I will not fight,' your resolve is futile. Nature will compel you."
+  },
+  {
+    "chapter": 18,
+    "verse": 60,
+    "sanskrit": "स्वभावजेन कौन्तेय निबद्धः स्वेन कर्मणा।कर्तुं नेच्छसि यन्मोहात्करिष्यस्यवशोऽपि तत्।।18.60।।",
+    "transliteration": "swbhāva-jena kaunteya nibaddhaḥ svena karmaṇā\nkartuṁ nechchhasi yan mohāt kariṣhyasy avaśho ’pi tat",
+    "hindi": "।।18.60।।हे कुन्तीनन्दन ! अपने स्वभावजन्य कर्मसे बँधा हुआ तू मोहके कारण जो नहीं करना चाहता, उसको तू (क्षात्र-प्रकृतिके) परवश होकर करेगा।",
+    "english": "O Arjuna, bound by your own duty born out of your own inner disposition, and having no control over your own will, you will be compelled to do that very thing which you now do not desire to do through delusion."
+  },
+  {
+    "chapter": 18,
+    "verse": 61,
+    "sanskrit": "ईश्वरः सर्वभूतानां हृद्देशेऽर्जुन तिष्ठति।भ्रामयन्सर्वभूतानि यन्त्रारूढानि मायया।।18.61।।",
+    "transliteration": "īśhvaraḥ sarva-bhūtānāṁ hṛid-deśhe ‘rjuna tiṣhṭhati\nbhrāmayan sarva-bhūtāni yantrārūḍhāni māyayā",
+    "hindi": "।।18.61।।हे अर्जुन ! ईश्वर सम्पूर्ण प्राणियोंके हृदयमें रहता है और अपनी मायासे शरीररूपी यन्त्रपर आरूढ़ हुए सम्पूर्ण प्राणियोंको (उनके स्वभावके अनुसार) भ्रमण कराता रहता है।",
+    "english": "The Lord, O Arjuna, abides in the heart of every being, spinning them round and round, as if mounted on a wheel, by His power."
+  },
+  {
+    "chapter": 18,
+    "verse": 62,
+    "sanskrit": "तमेव शरणं गच्छ सर्वभावेन भारत।तत्प्रसादात्परां शान्तिं स्थानं प्राप्स्यसि शाश्वतम्।।18.62।।",
+    "transliteration": "tam eva śharaṇaṁ gachchha sarva-bhāvena bhārata\ntat-prasādāt parāṁ śhāntiṁ sthānaṁ prāpsyasi śhāśhvatam",
+    "hindi": "।।18.62।।हे भरतवंशोद्भव अर्जुन ! तू सर्वभावसे उस ईश्वरकी ही शरणमें चला जा। उसकी कृपासे तू परमशान्ति-(संसारसे सर्वथा उपरति-) को और अविनाशी परमपदको प्राप्त हो जायगा।",
+    "english": "Seek refuge in Him alone, O Arjuna, with the entirety of your being. By His grace, you shall find supreme peace and an eternal abode."
+  },
+  {
+    "chapter": 18,
+    "verse": 63,
+    "sanskrit": "इति ते ज्ञानमाख्यातं गुह्याद्गुह्यतरं मया।विमृश्यैतदशेषेण यथेच्छसि तथा कुरु।।18.63।।",
+    "transliteration": "iti te jñānam ākhyātaṁ guhyād guhyataraṁ mayā\nvimṛiśhyaitad aśheṣheṇa yathechchhasi tathā kuru",
+    "hindi": "।।18.63।।यह गुह्यसे भी गुह्यतर (शरणागतिरूप) ज्ञान मैंने तुझे कह दिया। अब तू इसपर अच्छी तरहसे विचार करके जैसा चाहता है, वैसा कर।",
+    "english": "Thus, the knowledge, the mystery of mysteries, has been declared to you by Me. Reflecting on it fully, do as you will."
+  },
+  {
+    "chapter": 18,
+    "verse": 64,
+    "sanskrit": "सर्वगुह्यतमं भूयः श्रृणु मे परमं वचः।इष्टोऽसि मे दृढमिति ततो वक्ष्यामि ते हितम्।।18.64।।",
+    "transliteration": "sarva-guhyatamaṁ bhūyaḥ śhṛiṇu me paramaṁ vachaḥ\niṣhṭo ‘si me dṛiḍham iti tato vakṣhyāmi te hitam",
+    "hindi": "।।18.64।।सबसे अत्यन्त गोपनीय वचन तू फिर मेरेसे सुन। तू मेरा अत्यन्त प्रिय है, इसलिये मैं तेरे हितकी बात कहूँगा।",
+    "english": "Hear again My supreme word, the most secret of all; as I am exceedingly fond of you, I am telling you what is good for you."
+  },
+  {
+    "chapter": 18,
+    "verse": 65,
+    "sanskrit": "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु।मामेवैष्यसि सत्यं ते प्रतिजाने प्रियोऽसि मे।।18.65।।",
+    "transliteration": "man-manā bhava mad-bhakto mad-yājī māṁ namaskuru\nmām evaiṣhyasi satyaṁ te pratijāne priyo ‘si me",
+    "hindi": "।।18.65।।तू मेरा भक्त हो जा, मेरेमें मनवाला हो जा, मेरा पूजन करनेवाला हो जा और मेरेको नमस्कार कर। ऐसा करनेसे तू मेरेको ही प्राप्त हो जायगा -- यह मैं तेरे सामने सत्य प्रतिज्ञा करता हूँ; क्योंकि तू मेरा अत्यन्त प्रिय है।",
+    "english": "Focus your mind on Me. Be My devotee. Worship Me. Prostrate before Me. You will come to Me alone. I promise you truly; for you are dear to Me."
+  },
+  {
+    "chapter": 18,
+    "verse": 66,
+    "sanskrit": "सर्वधर्मान्परित्यज्य मामेकं शरणं व्रज।अहं त्वा सर्वपापेभ्यो मोक्षयिष्यामि मा शुचः।।18.66।।",
+    "transliteration": "sarva-dharmān parityajya mām ekaṁ śharaṇaṁ vraja\nahaṁ tvāṁ sarva-pāpebhyo mokṣhayiṣhyāmi mā śhuchaḥ",
+    "hindi": "।।18.66।।सम्पूर्ण धर्मोंका आश्रय छोड़कर तू केवल मेरी शरणमें आ जा। मैं तुझे सम्पूर्ण पापोंसे मुक्त कर दूँगा, चिन्ता मत कर।",
+    "english": "Relinquishing all Dharmas completely, seek Me alone for refuge. I will release you from all sins; grieve not."
+  },
+  {
+    "chapter": 18,
+    "verse": 67,
+    "sanskrit": "इदं ते नातपस्काय नाभक्ताय कदाचन।न चाशुश्रूषवे वाच्यं न च मां योऽभ्यसूयति।।18.67।।",
+    "transliteration": "idaṁ te nātapaskyāya nābhaktāya kadāchana\nna chāśhuśhruṣhave vāchyaṁ na cha māṁ yo ‘bhyasūtayi",
+    "hindi": "।।18.67।।यह सर्वगुह्यतम वचन अतपस्वीको मत कहना; अभक्तको कभी मत कहना; जो सुनना नहीं चाहता, उसको मत कहना; और जो मेरेमें दोषदृष्टि करता है, उससे भी मत कहना।",
+    "english": "Never should this be told by you to one who is not austere, who is not a devotee, nor to one who has no desire to listen, nor certainly to him who speaks ill of Me."
+  },
+  {
+    "chapter": 18,
+    "verse": 68,
+    "sanskrit": "य इमं परमं गुह्यं मद्भक्तेष्वभिधास्यति।भक्ितं मयि परां कृत्वा मामेवैष्यत्यसंशयः।।18.68।।",
+    "transliteration": "ya idaṁ paramaṁ guhyaṁ mad-bhakteṣhv abhidhāsyati\nbhaktiṁ mayi parāṁ kṛitvā mām evaiṣhyaty asanśhayaḥ",
+    "hindi": "।।18.68।।मेरेमें पराभक्ति करके जो इस परम गोपनीय संवाद-(गीता-ग्रन्थ) को मेरे भक्तोंमें कहेगा, वह मुझे ही प्राप्त होगा -- इसमें कोई सन्देह नहीं है।",
+    "english": "He who proclaims this supreme mystery among My devotees shall come to Me, acquiring supreme devotion towards Me. There is no doubt about this."
+  },
+  {
+    "chapter": 18,
+    "verse": 69,
+    "sanskrit": "न च तस्मान्मनुष्येषु कश्िचन्मे प्रियकृत्तमः।भविता न च मे तस्मादन्यः प्रियतरो भुवि।।18.69।।",
+    "transliteration": "na cha tasmān manuṣhyeṣhu kaśhchin me priya-kṛittamaḥ\nbhavitā na cha me tasmād anyaḥ priyataro bhuvi",
+    "hindi": "।।18.69।।उसके समान मेरा अत्यन्त प्रिय कार्य करनेवाला मनुष्योंमें कोई भी नहीं है और इस भूमण्डलपर उसके समान मेरा दूसरा कोई प्रियतर होगा भी नहीं।",
+    "english": "There is no one among men who does dearer service to Me than him. Nor shall there be anyone on earth dearer to Me than him."
+  },
+  {
+    "chapter": 18,
+    "verse": 70,
+    "sanskrit": "अध्येष्यते च य इमं धर्म्यं संवादमावयोः।ज्ञानयज्ञेन तेनाहमिष्टः स्यामिति मे मतिः।।18.70।।",
+    "transliteration": "adhyeṣhyate cha ya imaṁ dharmyaṁ saṁvādam āvayoḥ\njñāna-yajñena tenāham iṣhṭaḥ syām iti me matiḥ",
+    "hindi": "।।18.70।।जो मनुष्य हम दोनोंके इस धर्ममय संवादका अध्ययन करेगा, उसके द्वारा भी मैं ज्ञानयज्ञसे पूजित होऊँगा -- ऐसा मेरा मत है।",
+    "english": "And he who will study our dialogue, which is consistent with Dharma, by him I shall be worshipped through the sacrifice of knowledge; that is My view."
+  },
+  {
+    "chapter": 18,
+    "verse": 71,
+    "sanskrit": "श्रद्धावाननसूयश्च श्रृणुयादपि यो नरः।सोऽपि मुक्तः शुभाँल्लोकान्प्राप्नुयात्पुण्यकर्मणाम्।।18.71।।",
+    "transliteration": "śhraddhāvān anasūyaśh cha śhṛiṇuyād api yo naraḥ\nso ‘pi muktaḥ śhubhāl lokān prāpnuyāt puṇya-karmaṇām",
+    "hindi": "।।18.71।।श्रद्धावान् और दोषदृष्टिसे रहित जो मनुष्य इस गीता-ग्रन्थको सुन भी लेगा, वह भी सम्पूर्ण पापोंसे मुक्त होकर पुण्यकारियोंके शुभ लोकोंको प्राप्त हो जायगा।",
+    "english": "And the man who listens to it with faith and without cavil, he too shall be released and shall reach the auspicious realms of those who have performed virtuous deeds."
+  },
+  {
+    "chapter": 18,
+    "verse": 72,
+    "sanskrit": "कच्चिदेतच्छ्रुतं पार्थ त्वयैकाग्रेण चेतसा।कच्चिदज्ञानसंमोहः प्रनष्टस्ते धनञ्जय।।18.72।।",
+    "transliteration": "kachchid etach chhrutaṁ pārtha tvayaikāgreṇa chetasā\nkachchid ajñāna-sammohaḥ pranaṣhṭas te dhanañjaya",
+    "hindi": "।।18.72।।हे पृथानन्दन ! क्या तुमने एकाग्र-चित्तसे इसको सुना ?और हे धनञ्जय ! क्या तुम्हारा अज्ञानसे उत्पन्न मोह नष्ट हुआ ?",
+    "english": "Have you heard this, O Arjuna, with a single-minded focus? Has your delusion, caused by ignorance, been dispelled?"
+  },
+  {
+    "chapter": 18,
+    "verse": 73,
+    "sanskrit": "अर्जुन उवाचनष्टो मोहः स्मृतिर्लब्धा त्वत्प्रसादान्मयाच्युत।स्थितोऽस्मि गतसन्देहः करिष्ये वचनं तव।।18.73।।",
+    "transliteration": "arjuna uvācha\nnaṣhṭo mohaḥ smṛitir labdhā tvat-prasādān mayāchyuta\nsthito ‘smi gata-sandehaḥ kariṣhye vachanaṁ tava",
+    "hindi": "।।18.73।।अर्जुन बोले -- हे अच्युत ! आपकी कृपासे मेरा मोह नष्ट हो गया है और स्मृति प्राप्त हो गयी है। मैं सन्देहरहित होकर स्थित हूँ। अब मैं आपकी आज्ञाका पालन करूँगा।",
+    "english": "Arjuna said, \"My delusion has been destroyed, and, by Your grace, O Krsna, I have gained knowledge (Smrti). Freed from doubts, I stand steadfast, and I will fulfill Your will.\""
+  },
+  {
+    "chapter": 18,
+    "verse": 74,
+    "sanskrit": "सञ्जय उवाचइत्यहं वासुदेवस्य पार्थस्य च महात्मनः।संवादमिममश्रौषमद्भुतं रोमहर्षणम्।।18.74।।",
+    "transliteration": "sañjaya uvācha\nity ahaṁ vāsudevasya pārthasya cha mahātmanaḥ\nsaṁvādam imam aśhrauṣham adbhutaṁ roma-harṣhaṇam",
+    "hindi": "।।18.74।।सञ्जय बोले -- इस प्रकार मैंने भगवान् वासुदेव और महात्मा पृथानन्दन अर्जुनका यह रोमाञ्चित करनेवाला अद्भुत संवाद सुना।",
+    "english": "Sanjaya said, Thus I have heard this wondrous dialogue between Vasudeva and the great-minded Arjuna, which makes my hair stand on end."
+  },
+  {
+    "chapter": 18,
+    "verse": 75,
+    "sanskrit": "व्यासप्रसादाच्छ्रुतवानेतद्गुह्यमहं परम्।योगं योगेश्वरात्कृष्णात्साक्षात्कथयतः स्वयम्।।18.75।।",
+    "transliteration": "vyāsa-prasādāch chhrutavān etad guhyam ahaṁ param\nyogaṁ yogeśhvarāt kṛiṣhṇāt sākṣhāt kathayataḥ svayam",
+    "hindi": "।।18.75।।व्यासजीकी कृपासे मैंने स्वयं इस परम गोपनीय योग (गीता-ग्रन्थ) को कहते हुए साक्षात् योगेश्वर भगवान् श्रीकृष्णसे सुना है।",
+    "english": "By the grace of Vyasa, I have heard this supreme mystery of Yoga, declared in person by Krsna, the Lord of Yoga."
+  },
+  {
+    "chapter": 18,
+    "verse": 76,
+    "sanskrit": "राजन्संस्मृत्य संस्मृत्य संवादमिममद्भुतम्।केशवार्जुनयोः पुण्यं हृष्यामि च मुहुर्मुहुः।।18.76।।",
+    "transliteration": "rājan sansmṛitya sansmṛitya saṁvādam imam adbhutam\nkeśhavārjunayoḥ puṇyaṁ hṛiṣhyāmi cha muhur muhuḥ",
+    "hindi": "।।18.76।।हे राजन् ! भगवान् श्रीकृष्ण और अर्जुनके इस पवित्र और अद्भुत संवादको याद कर-करके मैं बार-बार हर्षित हो रहा हूँ।",
+    "english": "O King, remembering again and again this wondrous and auspicious dialogue between Sri Krishna and Arjuna, I rejoice time and again."
+  },
+  {
+    "chapter": 18,
+    "verse": 77,
+    "sanskrit": "तच्च संस्मृत्य संस्मृत्य रूपमत्यद्भुतं हरेः।\n\nविस्मयो मे महान् राजन् हृष्यामि च पुनः पुनः।।18.77।।",
+    "transliteration": "tach cha sansmṛitya saṁsmṛitya rūpam aty-adbhutaṁ hareḥ\nvismayo ye mahān rājan hṛiṣhyāmi cha punaḥ punaḥ",
+    "hindi": "।।18.77।।हे राजन् ! भगवान् श्रीकृष्णके उस अत्यन्त अद्भुत विराट्रूपको याद कर-करके मेरेको बड़ा भारी आश्चर्य हो रहा है और मैं बार-बार हर्षित हो रहा हूँ।",
+    "english": "And, remembering over and over again that most marvelous form of Hari, great is my amazement, O King, and I rejoice again and again."
+  },
+  {
+    "chapter": 18,
+    "verse": 78,
+    "sanskrit": "यत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः।\n\nतत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम।।18.78।",
+    "transliteration": "yatra yogeśhvaraḥ kṛiṣhṇo yatra pārtho dhanur-dharaḥ\ntatra śhrīr vijayo bhūtir dhruvā nītir matir mama",
+    "hindi": "।।18.78।।जहाँ योगेश्वर भगवान् श्रीकृष्ण हैं और जहाँ गाण्डीवधनुषधारी अर्जुन हैं, वहाँ ही श्री, विजय, विभूति और अचल नीति है -- ऐसा मेरा मत है।",
+    "english": "Wherever there is Sri Krsna, the Lord of Yoga, and Arjuna the archer, there is always fortune, victory, wealth, and sound morality. This is my firm conviction."
+  }
+]

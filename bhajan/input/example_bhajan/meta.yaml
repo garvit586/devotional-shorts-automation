@@ -1,0 +1,21 @@
+# meta.yaml — Bhajan metadata (all fields are optional)
+# Place this file alongside audio.mp3 in bhajan/input/{name}/
+#
+# If this file is missing, the pipeline infers title from the folder name
+# and generates content without deity-specific context.
+
+title: "Hanuman Chalisa"        # display title used in video overlays and YouTube title
+deity: "Hanuman"                 # deity name — used in image prompts, tags, and descriptions
+mood: "devotional, powerful"     # mood hint sent to Gemini for image/content generation
+language: "Hindi"                # language of the bhajan
+
+# Optional: paste partial or full lyrics here.
+# Gemini uses them to write a more accurate description and hook lines.
+# Leave blank if you don't have them — Gemini will write typical verses for this deity.
+# IMPORTANT: lyrics lines must be indented by 2+ spaces under "lyrics: |"
+# Without indentation, YAML will throw a ScannerError.
+lyrics: |
+  श्रीगुरु चरन सरोज रज निज मन मुकुर सुधार।
+  बरनउँ रघुबर बिमल जसु जो दायकु फल चार।।
+  बुद्धिहीन तनु जानिके सुमिरौं पवन-कुमार।
+  बल बुधि विद्या देहु मोहिं हरहु कलेस विकार।।

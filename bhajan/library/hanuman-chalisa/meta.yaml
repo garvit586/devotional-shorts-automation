@@ -1,0 +1,145 @@
+title: "Hanuman Chalisa | Full Path"
+deity: "Hanuman"
+mood: "devotional, powerful, uplifting, heroic"
+language: "Hindi/Awadhi"
+
+occasion: "Hanuman Jayanti, Tuesdays, Saturdays"
+content_type: "Hanuman Chalisa full recitation"
+theme: "Hanuman Chalisa, Bajrangbali, Tulsidas, Ram Bhakti, Sankat Mochan"
+
+# Plain lyrics — used by the LLM for description/hooks (keep readable, no tags)
+lyrics: |
+  Shri Guru charan saroj raj, nij man mukur sudhari
+  Barnau Raghubar bimal jasu, jo dayak phal chari
+  Buddhi heen tanu janike, sumirau Pavan Kumar
+  Bal buddhi vidya dehu mohi, harahu kalesh vikar
+
+  Jai Hanuman gyan gun sagar
+  Jai Kapis tihun lok ujagar
+  Ram doot atulit bal dhama
+  Anjani putra Pavan sut nama
+
+# Singing lyrics for ACE-Step — [verse] tags on EVERY sung section.
+# Never use [intro]/[outro] tags: the model treats those as instrumental
+# and swallows the words under them.
+gen_lyrics: |
+  [verse]
+  Shri Guru charan saroj raj, nij man mukur sudhari
+  Barnau Raghubar bimal jasu, jo dayak phal chari
+  Buddhi heen tanu janike, sumirau Pavan Kumar
+  Bal buddhi vidya dehu mohi, harahu kalesh vikar
+
+  [verse]
+  Jai Hanuman gyan gun sagar
+  Jai Kapis tihun lok ujagar
+  Ram doot atulit bal dhama
+  Anjani putra Pavan sut nama
+
+  Mahabir bikram bajrangi
+  Kumati nivar sumati ke sangi
+  Kanchan baran biraj subesa
+  Kanan kundal kunchit kesa
+
+  Hath bajra aur dhvaja biraje
+  Kandhe moonj janeu saje
+  Shankar suvan Kesari nandan
+  Tej pratap maha jag bandan
+
+  Vidyavan guni ati chatur
+  Ram kaj karibe ko aatur
+  Prabhu charitra sunibe ko rasiya
+  Ram Lakhan Sita man basiya
+
+  [verse]
+  Sukshma roop dhari Siyahi dikhava
+  Bikat roop dhari Lanka jarava
+  Bhima roop dhari asur sanhare
+  Ramachandra ke kaj sanvare
+
+  Laye Sanjivan Lakhan jiyaye
+  Shri Raghubir harashi ur laye
+  Raghupati kinhi bahut badai
+  Tum mam priya Bharat-hi sam bhai
+
+  Sahas badan tumharo jas gavein
+  As kahi Shripati kanth lagavein
+  Sankadik Brahmadi munisa
+  Narad Sarad sahit ahisa
+
+  Jam Kuber digpal jahan te
+  Kabi kobid kahi sake kahan te
+  Tum upkar Sugrivahin keenha
+  Ram milaye rajpad deenha
+
+  [verse]
+  Tumharo mantra Bibhishan mana
+  Lankeshwar bhaye sab jag jana
+  Jug sahastra jojan par bhanu
+  Leelyo tahi madhur phal janu
+
+  Prabhu mudrika meli mukh mahi
+  Jaladhi langhi gaye achraj nahi
+  Durgam kaj jagat ke jete
+  Sugam anugrah tumhre tete
+
+  Ram duware tum rakhvare
+  Hot na aagya binu paisare
+  Sab sukh lahai tumhari sarna
+  Tum rakshak kahu ko darna
+
+  Aapan tej samharo aapai
+  Teenon lok hank te kanpai
+  Bhoot pisach nikat nahin aavai
+  Mahabir jab naam sunavai
+
+  [verse]
+  Nase rog harai sab peera
+  Japat nirantar Hanumat beera
+  Sankat te Hanuman chhudavai
+  Man kram bachan dhyan jo lavai
+
+  Sab par Ram tapasvi raja
+  Tin ke kaj sakal tum saja
+  Aur manorath jo koi lavai
+  Soi amit jeevan phal pavai
+
+  Charon jug partap tumhara
+  Hai parsiddh jagat ujiyara
+  Sadhu sant ke tum rakhware
+  Asur nikandan Ram dulare
+
+  Ashta siddhi nau nidhi ke data
+  As bar deen Janki Mata
+  Ram rasayan tumhare pasa
+  Sada raho Raghupati ke dasa
+
+  [verse]
+  Tumhare bhajan Ram ko pavai
+  Janam janam ke dukh bisravai
+  Ant kaal Raghubar pur jai
+  Jahan janam Hari bhakt kahai
+
+  Aur devta chitt na dharai
+  Hanumat sei sarb sukh karai
+  Sankat katai mitai sab peera
+  Jo sumirai Hanumat balbeera
+
+  Jai jai jai Hanuman Gosain
+  Kripa karahu gurudev ki nain
+  Jo sat bar path kar koi
+  Chhutahi bandi maha sukh hoi
+
+  Jo yah padhai Hanuman Chalisa
+  Hoye siddhi sakhi Gaurisa
+  Tulsidas sada Hari chera
+  Keejai Nath hriday mahn dera
+
+  [verse]
+  Pavan tanay sankat harana, mangal murati roop
+  Ram Lakhan Sita sahit, hriday basahu sur bhoop
+
+# Optional overrides (defaults come from config bhajan.music.styles):
+# styles:
+#   traditional: "your custom style prompt"
+#   energetic: "your custom style prompt"
+# duration: 120   # force a target length; omit to end with the lyrics

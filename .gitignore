@@ -1,0 +1,48 @@
+# Secrets
+.env
+client_secrets.json
+youtube_token.json
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Generated media / outputs
+outputs/
+generated/
+bhajan/generated/
+bhajan/review/
+meditation/generated/
+rashifal/assets/*
+!rashifal/assets/.gitkeep
+assets/music/*
+!assets/music/.gitkeep
+meditation/nature_sounds/*
+!meditation/nature_sounds/.gitkeep
+
+# User inputs (keep the examples)
+bhajan/input/*
+!bhajan/input/example_bhajan/
+meditation/input/*
+!meditation/input/example_meditation/
+
+# Runtime state / logs
+scheduler/state.json
+*.log
+
+# Media files anywhere
+*.mp3
+*.mp4
+*.wav
+*.m4a
+!docs/demo.mp4
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,35 @@
+# Sanskrit TTS model requirements
+# Install order matters — torch first, then unsloth
+
+# 1. PyTorch with CUDA (pick your CUDA version from https://pytorch.org/get-started/locally/)
+#    CUDA 12.1 (RTX A4000):
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.1+cu121
+torchaudio==2.3.1+cu121
+
+# 2. Unsloth — install AFTER torch
+#    Run this separately in terminal:
+#    pip install "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"
+
+# 3. SNAC audio codec
+snac
+
+# 4. HuggingFace
+transformers>=4.40.0
+huggingface_hub>=0.23.0
+accelerate>=0.30.0
+
+# 5. Audio output
+soundfile
+numpy
+
+
+
+# 1. PyTorch with CUDA
+pip install torch==2.3.1 torchaudio==2.3.1 --index-url https://download.pytorch.org/whl/cu121
+
+# 2. Unsloth (must be after torch)
+pip install "unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git"
+
+# 3. Rest
+pip install snac transformers huggingface_hub accelerate soundfile

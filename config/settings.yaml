@@ -1,0 +1,285 @@
+# ── Video Generator Settings ──────────────────────────────────────────────────
+
+paths:
+  # Defaults only — override per-machine via FFMPEG_PATH / FFPROBE_PATH in .env
+  # (working across multiple machines with different install locations)
+  ffmpeg: "ffmpeg"
+  ffprobe: "ffprobe"
+  data_dir: "data"
+  generated_dir: "generated"
+  outputs_dir: "outputs"
+  assets_dir: "assets"
+  fonts:
+    devanagari: "C:/Windows/Fonts/Nirmala.ttc"
+    latin: "Arial"
+
+# ── Sanskrit TTS chant (rverma0631/Sanskrit_TTS) ─────────────────────────────
+sanskrit_tts:
+  model_id: "rverma0631/Sanskrit_TTS"
+  snac_model_id: "hubertsiuzdak/snac_24khz"
+  voice_id: 1070
+  max_new_tokens: 2400
+  voice_volume: 2.5      # boost TTS volume before mixing (raise if too quiet)
+  tempo_rate: 1.0        # 1.0 = normal speed, 0.80 = 20% slower (chant pace)
+  pitch_steps: 0         # 0 = no pitch shift; negative = lower/deeper
+
+# ── ACE-Step (Sanskrit chant) — kept for reference ───────────────────────────
+ace_step:
+  api_url: "http://127.0.0.1:8001"
+  model: "acestep-v15-turbo"
+  audio_duration: 15         # seconds — 15s chant per verse
+  lyrics_script: "transliteration"  # "devanagari" | "transliteration" — rollback: change to devanagari
+  bpm: 80
+  key_scale: "C Major"
+  time_signature: "4"
+  inference_steps: 20
+  audio_format: "mp3"
+  poll_interval: 8           # seconds between status checks
+  caption: >
+    sanskrit shloka recitation, clear male voice, accurate pronunciation,
+    minimal background music, tanpura drone only, slow recitation,
+    sacred vedic chanting, spoken devotional recitation, lyrics focused,
+    no choir, no harmony, no instrumental solos
+
+# ── Gemini LLM ────────────────────────────────────────────────────────────────
+gemini:
+  api_key: ""                # set via GEMINI_API_KEY env var or .env
+  model: "gemini-2.5-flash"
+  temperature: 0.7
+  max_output_tokens: 8192
+
+# ── Image Generation ──────────────────────────────────────────────────────────
+image:
+  backend: "azure_openai"    # options: azure_openai | flux
+  width: 1080
+  height: 1920
+  images_per_verse: 1
+  style_suffix: >
+    Indian epic art, Rajput miniature influence, Tanjore influence,
+    high detail, cinematic lighting, jewel tones, no text or letters in the image
+
+  azure_openai:
+    api_key: ""              # set via OPENAI_API_KEY env var or .env
+    api_base: ""             # set via OPENAI_API_BASE env var or .env
+    api_version: "2024-02-01"  # only used for Azure endpoints
+    model: "gpt-image-2"
+    quality: "low"
+    size: "1024x1536"
+
+  flux:
+    api_url: "http://localhost:7860"   # ComfyUI / diffusers server when ready
+    steps: 30
+    guidance_scale: 3.5
+
+# ── CosyVoice 2 (Hindi narration) ────────────────────────────────────────────
+cosyvoice:
+  enabled: true
+  edge_tts_voice: "hi-IN-SwaraNeural"  # hi-IN-SwaraNeural (female) | hi-IN-MadhurNeural (male)
+  target_duration: 17        # seconds — used only for silence fallback
+
+# ── Video Composition ─────────────────────────────────────────────────────────
+composer:
+  fps: 30
+  width: 1080
+  height: 1920
+  codec: "libx264"
+  preset: "fast"
+  crf: 20
+  audio_bitrate: "192k"
+  audio_sample_rate: 48000
+  target_lufs: -14
+
+  short:
+    min_duration: 25
+    max_duration: 60           # YouTube Shorts limit
+    image_display_seconds: 4   # seconds per image in short
+    fade_duration: 1.0
+
+  ken_burns:
+    zoom_start: 1.0
+    zoom_end: 1.3
+    zoom_step: 0.0003
+
+  text:
+    top_label:
+      font_size: 42
+      color: "white"
+      shadow: true
+      y_offset: 55
+    sanskrit:
+      font_size: 42
+      color: "gold"
+      y_from_bottom: 360
+      line_spacing: 58
+    transliteration:
+      font_size: 26
+      color: "0xFFFFCC"
+    hindi_meaning:
+      font_size: 36
+      color: "white"
+      y_from_bottom: 180
+      max_chars_per_line: 32
+
+# ── YouTube Upload ────────────────────────────────────────────────────────────
+youtube:
+  client_secrets: "client_secrets.json"   # download from console.cloud.google.com
+  token_file: "youtube_token.json"        # auto-created after first auth
+  category_id: "27"                       # 22=People & Blogs, 27=Education
+  privacy: "public"                       # private | public | unlisted
+  default_language: "hi"
+  made_for_kids: false
+  playlist_id: ""                         # your Gita Shorts playlist ID (YouTube Studio > Playlists)
+
+# ── Bhajan Pipeline ───────────────────────────────────────────────────────────
+bhajan:
+  clip_duration_seconds: 32      # length of each YouTube Short clip
+
+  youtube:
+    privacy: "public"            # released at schedule.bhajan slot; private in Studio until then (review window)
+    playlist_id: ""              # set to your Bhajan playlist ID from YouTube Studio
+
+  # ACE-Step 1.5 local music generation (review-queue workflow)
+  music:
+    api_url: "http://127.0.0.1:8001"
+    server_dir: "../ace-step"     # path to your ACE-Step checkout (or set ACESTEP_SERVER_DIR in .env)
+    lm_model: "acestep-5Hz-lm-1.7B"
+    vocal_language: "hi"
+    takes_per_style: 2           # batch size per style → styles × takes files in review/
+    audio_format: "mp3"
+    poll_interval: 20            # seconds between status checks
+    timeout_minutes: 90          # full-length bhajans take a while on laptop GPU
+    styles:                      # 2-style contrast; meta.yaml `styles:` overrides
+      traditional: >
+        traditional devotional bhajan, male solo vocals, steady rhythmic
+        recitation, harmonium, tabla, manjira, medium tempo, reverent,
+        peaceful, temple ambience
+      energetic: >
+        energetic devotional bhajan, strong male vocals with chorus,
+        dholak, tabla, harmonium, driving rhythm, uplifting, heroic, festive
+
+  openai:
+    api_key: ""                  # set via OPENAI_API_KEY in .env (direct OpenAI, no base URL)
+    llm_model: "gpt-5.4-mini"          # GPT model for content + metadata generation
+    image_model: "gpt-image-2"   # gpt-image-1 for scene image generation
+    image_size: "1536x1024"      # landscape — gpt-image-1 supported: 1024x1024 | 1536x1024 | 1024x1536
+    image_quality: "low"      # gpt-image-1 quality: low | medium | high
+
+  image:
+    images_per_video: 1          # legacy fallback (used only when LLM returns no scene plan)
+    rate_limit_wait: 7           # seconds between image API calls
+
+  # Scene planning — duration-driven visual variety
+  scenes:
+    seconds_per_scene: 22        # one visual per ~22s of audio
+    min_scenes: 1
+    max_scenes: 1
+    stock_ratio: 0.4             # ~40% ambience B-roll from Pexels, rest AI-generated
+
+  # Pexels stock footage/photos for ambience scenes (free API — pexels.com/api)
+  pexels:
+    api_key: ""                  # set via PEXELS_API_KEY in .env; empty = all scenes AI-generated
+    prefer_videos: true          # real moving footage beats Ken Burns stills
+
+  video:
+    warm_grade: true             # subtle warm color grade to blend AI art with stock footage
+
+  # Verse alignment — Shorts cut on complete doha/chaupai boundaries
+  align:
+    enabled: true
+    whisper_model: "small"       # tiny | small | medium — bigger = better Hindi, slower
+    device: "auto"               # auto tries CUDA, falls back to CPU int8
+    min_verse_match: 0.5         # min fraction of matched words to trust a verse span
+    clip_min_seconds: 20         # Short = best-energy run of complete verses in this range
+    clip_max_seconds: 58
+
+# ── Rashifal Pipeline ─────────────────────────────────────────────────────────
+rashifal:
+  image:
+    images_per_rashi: 5          # pooled once via --build-assets, rotated randomly per day
+    rate_limit_wait: 7           # seconds between image API calls
+    style_suffix: >
+      vedic astrology art, zodiac symbol, cosmic starry background,
+      Indian miniature painting influence, jewel tones, mystical,
+      no text or letters in the image
+
+  narration:
+    voice: "hi-IN-SwaraNeural"   # hi-IN-SwaraNeural (female) | hi-IN-MadhurNeural (male)
+    rate: "+20%"                 # edge-tts Hindi voices speak slower than word-count math assumes;
+                                 # speeds up narration without trimming content (measured ~1.8 words/sec at +0%)
+
+  composer:
+    max_duration: 150            # safety ceiling — real length lands ~90-120s, not a hard cut
+
+  youtube:
+    playlist_id: ""               # your Daily Rashifal playlist ID
+    privacy: "public"            # flip to public after first manual review
+
+# ── Meditation Pipeline ───────────────────────────────────────────────────────
+meditation:
+  youtube:
+    privacy: "public"            # released at schedule.meditation slot; private in Studio until then
+    playlist_id: ""              # your Meditation playlist ID
+
+  audio:
+    sample_rate: 44100
+    nature_db: -18               # dB level for nature sounds under music (-18 = subtle)
+    crossfade_seconds: 10.0       # crossfade overlap at each loop boundary (seconds)
+
+  pexels:
+    api_key: ""                  # set via PEXELS_API_KEY in .env (shared with bhajan)
+
+  pixabay:
+    api_key: ""                  # set via PIXABAY_API_KEY in .env (free at pixabay.com/api)
+
+# ── Publish schedule ──────────────────────────────────────────────────────────
+# Videos upload as private with YouTube publishAt, so render time doesn't matter.
+# Slot times are tuned per channel from YouTube Analytics (audience activity).
+schedule:
+  utc_offset: "+05:30"
+  min_lead_minutes: 20
+  gita:
+    time: "11:00"
+    days: [Fri, Sun]             # scheduler/run.py skips all other days (2 Shorts/week)
+  rashifal:
+    time: "21:00"                # released the evening before its date
+  bhajan:
+    time: "11:00"
+    roll_forward: true           # slot passed → next day's 11:00
+    min_lead_minutes: 180        # ≥3h private review window in Studio
+  bhajan_shorts:
+    time: "11:00"                # Short N releases N days after the main video
+  meditation:
+    time: "11:00"
+    days: [Wed, Sun]
+    roll_forward: true
+    min_lead_minutes: 180
+
+# ── Content calendar (python scripts/content_calendar.py) ────────────────────
+# Publish deity content ~2 days before the festival. Dates are best-effort —
+# verify each against drikpanchang.com before relying on them, and extend yearly.
+calendar:
+  lead_days: 2
+  weekday_deity:
+    Mon: Shiva
+    Tue: Hanuman
+    Wed: Ganesh
+    Thu: Vishnu / Sai
+    Fri: Lakshmi / Durga
+    Sat: Hanuman / Shani
+    Sun: Surya
+  festivals:
+    - {date: "2026-10-29", name: "Karwa Chauth",            deity: "Shiva / Parvati"}
+    - {date: "2026-11-06", name: "Dhanteras",               deity: "Lakshmi / Dhanvantari"}
+    - {date: "2026-11-08", name: "Diwali (Lakshmi Puja)",   deity: "Lakshmi / Ganesh"}
+    - {date: "2026-11-09", name: "Govardhan Puja",          deity: "Krishna"}
+    - {date: "2026-11-11", name: "Bhai Dooj",               deity: "Yamraj / Chitragupta"}
+    - {date: "2026-11-15", name: "Chhath Puja",             deity: "Surya / Chhathi Maiya"}
+    - {date: "2026-11-20", name: "Dev Uthani Ekadashi",     deity: "Vishnu / Tulsi"}
+    - {date: "2026-11-24", name: "Kartik Purnima / Dev Deepawali", deity: "Shiva / Vishnu"}
+    - {date: "2026-12-20", name: "Gita Jayanti",            deity: "Krishna"}
+
+# ── Logging ───────────────────────────────────────────────────────────────────
+logging:
+  level: "INFO"              # DEBUG | INFO | WARNING | ERROR
+  format: "%(asctime)s [%(levelname)s] %(name)s — %(message)s"
+  log_file: "pipeline.log"

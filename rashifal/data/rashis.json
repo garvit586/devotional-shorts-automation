@@ -1,0 +1,14 @@
+[
+  { "key": "mesh",      "name_hindi": "मेष",     "name_english": "Aries",       "symbol": "♈" },
+  { "key": "vrishabh",  "name_hindi": "वृषभ",    "name_english": "Taurus",      "symbol": "♉" },
+  { "key": "mithun",    "name_hindi": "मिथुन",   "name_english": "Gemini",      "symbol": "♊" },
+  { "key": "kark",      "name_hindi": "कर्क",    "name_english": "Cancer",      "symbol": "♋" },
+  { "key": "simha",     "name_hindi": "सिंह",    "name_english": "Leo",         "symbol": "♌" },
+  { "key": "kanya",     "name_hindi": "कन्या",   "name_english": "Virgo",       "symbol": "♍" },
+  { "key": "tula",      "name_hindi": "तुला",    "name_english": "Libra",       "symbol": "♎" },
+  { "key": "vrishchik", "name_hindi": "वृश्चिक", "name_english": "Scorpio",     "symbol": "♏" },
+  { "key": "dhanu",     "name_hindi": "धनु",     "name_english": "Sagittarius", "symbol": "♐" },
+  { "key": "makar",     "name_hindi": "मकर",     "name_english": "Capricorn",   "symbol": "♑" },
+  { "key": "kumbh",     "name_hindi": "कुंभ",    "name_english": "Aquarius",    "symbol": "♒" },
+  { "key": "meen",      "name_hindi": "मीन",     "name_english": "Pisces",      "symbol": "♓" }
+]
